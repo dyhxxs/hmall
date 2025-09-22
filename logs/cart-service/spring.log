@@ -1,0 +1,83 @@
+14:37:26:925  INFO 30644 --- [main] com.dyh.cart.CartApplication             : The following 1 profile is active: "local"
+14:37:27:890  INFO 30644 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+14:37:27:896  INFO 30644 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+14:37:27:931  INFO 30644 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+14:37:28:258  INFO 30644 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9878110a-9d35-3712-817c-77ee7f532e25
+14:37:28:711  INFO 30644 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8082 (http)
+14:37:28:721  INFO 30644 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:37:28:721  INFO 30644 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:37:28:853  INFO 30644 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:37:28:853  INFO 30644 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1895 ms
+14:37:29:072  INFO 30644 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+14:37:31:923  INFO 30644 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:37:31:966  INFO 30644 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+14:37:34:008  INFO 30644 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:37:34:176  INFO 30644 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of ac207ffe-5209-4a57-949d-58770bbbf092
+14:37:34:176  INFO 30644 --- [main] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] RpcClient init label, labels = {module=naming, source=sdk}
+14:37:34:178  INFO 30644 --- [main] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:37:34:178  INFO 30644 --- [main] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:37:34:180  INFO 30644 --- [main] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:37:34:180  INFO 30644 --- [main] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] Try to connect to server on start up, server: {serverIp = '192.168.74.145', server main port = 8848}
+14:37:34:320  INFO 30644 --- [main] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] Success to connect to server [192.168.74.145:8848] on start up, connectionId = 1758350254216_192.168.74.47_63187
+14:37:34:320  INFO 30644 --- [main] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:37:34:320  INFO 30644 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] Notify connected event to listeners.
+14:37:34:320  INFO 30644 --- [main] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$497/0x00000008014e3308
+14:37:34:403  INFO 30644 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8082 (http) with context path ''
+14:37:34:572  INFO 30644 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cart-service 26.47.211.159:8082 register finished
+14:37:34:936  INFO 30644 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] Receive server push request, request = NotifySubscriberRequest, requestId = 1
+14:37:34:941  INFO 30644 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [ac207ffe-5209-4a57-949d-58770bbbf092] Ack server push request, request = NotifySubscriberRequest, requestId = 1
+14:37:36:050  INFO 30644 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:37:36:051  INFO 30644 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+14:37:36:055  INFO 30644 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+14:37:36:103  INFO 30644 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+14:37:36:291  INFO 30644 --- [main] com.dyh.cart.CartApplication             : Started CartApplication in 14.535 seconds (JVM running for 15.158)
+14:37:36:300  INFO 30644 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=cart-service, group=DEFAULT_GROUP
+14:37:36:302  INFO 30644 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=cart-service.yaml, group=DEFAULT_GROUP
+14:37:36:303  INFO 30644 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=cart-service-local.yaml, group=DEFAULT_GROUP
+15:09:12:288  WARN 30644 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+15:09:12:288  WARN 30644 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+15:09:12:294  WARN 30644 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+15:09:12:296  WARN 30644 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+15:09:12:451  INFO 30644 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+15:09:12:456  INFO 30644 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+15:09:12:785  INFO 30644 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+15:09:12:785  INFO 30644 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@69374e28[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+15:09:12:785  INFO 30644 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1758350254216_192.168.74.47_63187
+15:09:12:787  INFO 30644 --- [nacos-grpc-client-executor-396] c.a.n.c.remote.client.grpc.GrpcClient    : [1758350254216_192.168.74.47_63187]Ignore complete event,isRunning:false,isAbandon=false
+15:09:12:791  INFO 30644 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@288e50c1[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 397]
+15:14:30:253  INFO 21636 --- [main] com.dyh.cart.CartApplication             : The following 1 profile is active: "local"
+15:14:31:356  INFO 21636 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+15:14:31:361  INFO 21636 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+15:14:31:409  INFO 21636 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+15:14:31:873  INFO 21636 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9878110a-9d35-3712-817c-77ee7f532e25
+15:14:32:879  INFO 21636 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8082 (http)
+15:14:32:896  INFO 21636 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:14:32:896  INFO 21636 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+15:14:33:129  INFO 21636 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:14:33:129  INFO 21636 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2847 ms
+15:14:33:376  INFO 21636 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+15:14:36:071  INFO 21636 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:14:36:110  INFO 21636 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+15:14:38:219  INFO 21636 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:14:38:416  INFO 21636 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of dff25967-f941-4f5d-b418-7532b5d2d253
+15:14:38:416  INFO 21636 --- [main] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] RpcClient init label, labels = {module=naming, source=sdk}
+15:14:38:418  INFO 21636 --- [main] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+15:14:38:418  INFO 21636 --- [main] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+15:14:38:419  INFO 21636 --- [main] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+15:14:38:419  INFO 21636 --- [main] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] Try to connect to server on start up, server: {serverIp = '192.168.74.145', server main port = 8848}
+15:14:38:558  INFO 21636 --- [main] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] Success to connect to server [192.168.74.145:8848] on start up, connectionId = 1758352478474_192.168.74.47_65458
+15:14:38:558  INFO 21636 --- [main] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+15:14:38:558  INFO 21636 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] Notify connected event to listeners.
+15:14:38:558  INFO 21636 --- [main] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$497/0x00000008014e3308
+15:14:38:617  INFO 21636 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8082 (http) with context path ''
+15:14:38:632  INFO 21636 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cart-service 26.47.211.159:8082 register finished
+15:14:39:087  INFO 21636 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] Receive server push request, request = NotifySubscriberRequest, requestId = 12
+15:14:39:091  INFO 21636 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [dff25967-f941-4f5d-b418-7532b5d2d253] Ack server push request, request = NotifySubscriberRequest, requestId = 12
+15:14:40:066  INFO 21636 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:14:40:068  INFO 21636 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+15:14:40:072  INFO 21636 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+15:14:40:107  INFO 21636 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+15:14:40:240  INFO 21636 --- [main] com.dyh.cart.CartApplication             : Started CartApplication in 15.288 seconds (JVM running for 16.452)
+15:14:40:248  INFO 21636 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=cart-service, group=DEFAULT_GROUP
+15:14:40:249  INFO 21636 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=cart-service.yaml, group=DEFAULT_GROUP
+15:14:40:250  INFO 21636 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=cart-service-local.yaml, group=DEFAULT_GROUP

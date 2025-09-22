@@ -1,0 +1,138 @@
+14:37:26:895  INFO 30824 --- [main] com.dyh.trade.TradeApplication           : Starting TradeApplication using Java 11.0.23 on 邓云虎 with PID 30824 (E:\springboot\hmall\trade-service\target\classes started by 86159 in E:\springboot\hmall)
+14:37:26:903 DEBUG 30824 --- [main] com.dyh.trade.TradeApplication           : Running with Spring Boot v2.7.12, Spring v5.3.27
+14:37:26:904  INFO 30824 --- [main] com.dyh.trade.TradeApplication           : The following 1 profile is active: "local"
+14:37:28:172  INFO 30824 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=931df35f-f194-347b-a1bb-a7d795a385f6
+14:37:28:586  INFO 30824 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8085 (http)
+14:37:28:595  INFO 30824 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:37:28:595  INFO 30824 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:37:28:747  INFO 30824 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:37:28:747  INFO 30824 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1773 ms
+14:37:28:933  INFO 30824 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+14:37:30:162  INFO 30824 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'cart-service' URL not provided. Will try picking an instance via load-balancing.
+14:37:32:823  INFO 30824 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:37:32:858  INFO 30824 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+14:37:35:070  INFO 30824 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:37:35:369  INFO 30824 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 83882c55-0aa1-4808-8ef2-1bb31fe7373b
+14:37:35:446  INFO 30824 --- [main] org.reflections.Reflections              : Reflections took 37 ms to scan 1 urls, producing 3 keys and 6 values 
+14:37:35:487  INFO 30824 --- [main] org.reflections.Reflections              : Reflections took 13 ms to scan 1 urls, producing 4 keys and 9 values 
+14:37:35:500  INFO 30824 --- [main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 3 keys and 10 values 
+14:37:35:503  WARN 30824 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+14:37:35:514  INFO 30824 --- [main] org.reflections.Reflections              : Reflections took 10 ms to scan 1 urls, producing 1 keys and 5 values 
+14:37:35:529  INFO 30824 --- [main] org.reflections.Reflections              : Reflections took 10 ms to scan 1 urls, producing 1 keys and 7 values 
+14:37:35:556  INFO 30824 --- [main] org.reflections.Reflections              : Reflections took 24 ms to scan 1 urls, producing 2 keys and 8 values 
+14:37:35:560  WARN 30824 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+14:37:35:561  INFO 30824 --- [main] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] RpcClient init label, labels = {module=naming, source=sdk}
+14:37:35:564  INFO 30824 --- [main] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:37:35:565  INFO 30824 --- [main] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:37:35:566  INFO 30824 --- [main] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:37:35:570  INFO 30824 --- [main] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] Try to connect to server on start up, server: {serverIp = '192.168.74.145', server main port = 8848}
+14:37:39:640  INFO 30824 --- [main] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] Success to connect to server [192.168.74.145:8848] on start up, connectionId = 1758350259410_192.168.74.47_63326
+14:37:39:641  INFO 30824 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] Notify connected event to listeners.
+14:37:39:642  INFO 30824 --- [main] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:37:39:644  INFO 30824 --- [main] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$1008/0x00000008006ddc40
+14:37:39:733  INFO 30824 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8085 (http) with context path ''
+14:37:39:748  INFO 30824 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP trade-service 26.47.211.159:8085 register finished
+14:37:40:225  INFO 30824 --- [nacos-grpc-client-executor-10] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] Receive server push request, request = NotifySubscriberRequest, requestId = 2
+14:37:40:227  INFO 30824 --- [nacos-grpc-client-executor-10] com.alibaba.nacos.common.remote.client   : [83882c55-0aa1-4808-8ef2-1bb31fe7373b] Ack server push request, request = NotifySubscriberRequest, requestId = 2
+14:37:41:782  INFO 30824 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:37:41:782  INFO 30824 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+14:37:41:785  INFO 30824 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+14:37:41:804  INFO 30824 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+14:37:41:914  INFO 30824 --- [main] com.dyh.trade.TradeApplication           : Started TradeApplication in 17.627 seconds (JVM running for 18.849)
+15:09:09:920  WARN 30824 --- [Thread-4] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+15:09:09:920  WARN 30824 --- [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+15:09:09:926  WARN 30824 --- [Thread-4] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+15:09:09:927  WARN 30824 --- [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+15:09:10:421  INFO 30824 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+15:09:10:427  INFO 30824 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+15:09:10:755  INFO 30824 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+15:09:10:755  INFO 30824 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@45f5da59[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+15:09:10:755  INFO 30824 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1758350259410_192.168.74.47_63326
+15:09:10:758  INFO 30824 --- [nacos-grpc-client-executor-396] c.a.n.c.remote.client.grpc.GrpcClient    : [1758350259410_192.168.74.47_63326]Ignore complete event,isRunning:false,isAbandon=false
+15:09:10:759  INFO 30824 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@2c025649[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 397]
+15:12:54:531  INFO 19012 --- [main] com.dyh.trade.TradeApplication           : Starting TradeApplication using Java 11.0.23 on 邓云虎 with PID 19012 (E:\springboot\hmall\trade-service\target\classes started by 86159 in E:\springboot\hmall)
+15:12:54:532 DEBUG 19012 --- [main] com.dyh.trade.TradeApplication           : Running with Spring Boot v2.7.12, Spring v5.3.27
+15:12:54:534  INFO 19012 --- [main] com.dyh.trade.TradeApplication           : The following 1 profile is active: "local"
+15:12:54:756 ERROR 19012 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.IllegalStateException: Unable to read meta-data for class com.hmall.common.config.JsonConfig
+	at org.springframework.boot.autoconfigure.AutoConfigurationSorter$AutoConfigurationClass.getAnnotationMetadata(AutoConfigurationSorter.java:237) ~[spring-boot-autoconfigure-2.7.12.jar:2.7.12]
+	at org.springframework.boot.autoconfigure.AutoConfigurationSorter$AutoConfigurationClass.getOrder(AutoConfigurationSorter.java:208) ~[spring-boot-autoconfigure-2.7.12.jar:2.7.12]
+	at org.springframework.boot.autoconfigure.AutoConfigurationSorter$AutoConfigurationClass.access$000(AutoConfigurationSorter.java:154) ~[spring-boot-autoconfigure-2.7.12.jar:2.7.12]
+	at org.springframework.boot.autoconfigure.AutoConfigurationSorter.lambda$getInPriorityOrder$0(AutoConfigurationSorter.java:63) ~[spring-boot-autoconfigure-2.7.12.jar:2.7.12]
+	at java.base/java.util.TimSort.countRunAndMakeAscending(TimSort.java:360) ~[na:na]
+	at java.base/java.util.TimSort.sort(TimSort.java:234) ~[na:na]
+	at java.base/java.util.Arrays.sort(Arrays.java:1515) ~[na:na]
+	at java.base/java.util.ArrayList.sort(ArrayList.java:1750) ~[na:na]
+	at org.springframework.boot.autoconfigure.AutoConfigurationSorter.getInPriorityOrder(AutoConfigurationSorter.java:62) ~[spring-boot-autoconfigure-2.7.12.jar:2.7.12]
+	at org.springframework.boot.autoconfigure.AutoConfigurationImportSelector$AutoConfigurationGroup.sortAutoConfigurations(AutoConfigurationImportSelector.java:478) ~[spring-boot-autoconfigure-2.7.12.jar:2.7.12]
+	at org.springframework.boot.autoconfigure.AutoConfigurationImportSelector$AutoConfigurationGroup.selectImports(AutoConfigurationImportSelector.java:463) ~[spring-boot-autoconfigure-2.7.12.jar:2.7.12]
+	at org.springframework.context.annotation.ConfigurationClassParser$DeferredImportSelectorGrouping.getImports(ConfigurationClassParser.java:882) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.annotation.ConfigurationClassParser$DeferredImportSelectorGroupingHandler.processGroupImports(ConfigurationClassParser.java:809) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.annotation.ConfigurationClassParser$DeferredImportSelectorHandler.process(ConfigurationClassParser.java:780) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:192) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:331) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:247) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:311) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:112) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:748) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:564) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292) ~[spring-boot-2.7.12.jar:2.7.12]
+	at com.dyh.trade.TradeApplication.main(TradeApplication.java:15) ~[classes/:na]
+Caused by: java.io.FileNotFoundException: class path resource [com/hmall/common/config/JsonConfig.class] cannot be opened because it does not exist
+	at org.springframework.core.io.ClassPathResource.getInputStream(ClassPathResource.java:199) ~[spring-core-5.3.27.jar:5.3.27]
+	at org.springframework.core.type.classreading.SimpleMetadataReader.getClassReader(SimpleMetadataReader.java:55) ~[spring-core-5.3.27.jar:5.3.27]
+	at org.springframework.core.type.classreading.SimpleMetadataReader.<init>(SimpleMetadataReader.java:48) ~[spring-core-5.3.27.jar:5.3.27]
+	at org.springframework.core.type.classreading.SimpleMetadataReaderFactory.getMetadataReader(SimpleMetadataReaderFactory.java:103) ~[spring-core-5.3.27.jar:5.3.27]
+	at org.springframework.boot.type.classreading.ConcurrentReferenceCachingMetadataReaderFactory.createMetadataReader(ConcurrentReferenceCachingMetadataReaderFactory.java:86) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.type.classreading.ConcurrentReferenceCachingMetadataReaderFactory.getMetadataReader(ConcurrentReferenceCachingMetadataReaderFactory.java:73) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.core.type.classreading.SimpleMetadataReaderFactory.getMetadataReader(SimpleMetadataReaderFactory.java:81) ~[spring-core-5.3.27.jar:5.3.27]
+	at org.springframework.boot.autoconfigure.AutoConfigurationSorter$AutoConfigurationClass.getAnnotationMetadata(AutoConfigurationSorter.java:233) ~[spring-boot-autoconfigure-2.7.12.jar:2.7.12]
+	... 27 common frames omitted
+
+15:14:21:111  INFO 32276 --- [main] com.dyh.trade.TradeApplication           : Starting TradeApplication using Java 11.0.23 on 邓云虎 with PID 32276 (E:\springboot\hmall\trade-service\target\classes started by 86159 in E:\springboot\hmall)
+15:14:21:114 DEBUG 32276 --- [main] com.dyh.trade.TradeApplication           : Running with Spring Boot v2.7.12, Spring v5.3.27
+15:14:21:114  INFO 32276 --- [main] com.dyh.trade.TradeApplication           : The following 1 profile is active: "local"
+15:14:22:162  INFO 32276 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=931df35f-f194-347b-a1bb-a7d795a385f6
+15:14:22:511  INFO 32276 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8085 (http)
+15:14:22:521  INFO 32276 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:14:22:522  INFO 32276 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+15:14:22:748  INFO 32276 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:14:22:749  INFO 32276 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1584 ms
+15:14:23:081  INFO 32276 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+15:14:24:141  INFO 32276 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'cart-service' URL not provided. Will try picking an instance via load-balancing.
+15:14:27:172  INFO 32276 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:14:27:201  INFO 32276 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+15:14:29:112  INFO 32276 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:14:29:352  INFO 32276 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of d548776e-0c72-4a2a-bb65-729137fcbfc7
+15:14:29:392  INFO 32276 --- [main] org.reflections.Reflections              : Reflections took 20 ms to scan 1 urls, producing 3 keys and 6 values 
+15:14:29:415  INFO 32276 --- [main] org.reflections.Reflections              : Reflections took 8 ms to scan 1 urls, producing 4 keys and 9 values 
+15:14:29:424  INFO 32276 --- [main] org.reflections.Reflections              : Reflections took 6 ms to scan 1 urls, producing 3 keys and 10 values 
+15:14:29:428  WARN 32276 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+15:14:29:437  INFO 32276 --- [main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 1 keys and 5 values 
+15:14:29:447  INFO 32276 --- [main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 1 keys and 7 values 
+15:14:29:457  INFO 32276 --- [main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 2 keys and 8 values 
+15:14:29:459  WARN 32276 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+15:14:29:460  INFO 32276 --- [main] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] RpcClient init label, labels = {module=naming, source=sdk}
+15:14:29:464  INFO 32276 --- [main] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+15:14:29:464  INFO 32276 --- [main] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+15:14:29:465  INFO 32276 --- [main] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+15:14:29:468  INFO 32276 --- [main] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] Try to connect to server on start up, server: {serverIp = '192.168.74.145', server main port = 8848}
+15:14:33:485  INFO 32276 --- [main] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] Success to connect to server [192.168.74.145:8848] on start up, connectionId = 1758352473286_192.168.74.47_65443
+15:14:33:486  INFO 32276 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] Notify connected event to listeners.
+15:14:33:487  INFO 32276 --- [main] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+15:14:33:488  INFO 32276 --- [main] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$1008/0x00000008006ddc40
+15:14:33:590  INFO 32276 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8085 (http) with context path ''
+15:14:33:606  INFO 32276 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP trade-service 26.47.211.159:8085 register finished
+15:14:34:052  INFO 32276 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] Receive server push request, request = NotifySubscriberRequest, requestId = 11
+15:14:34:055  INFO 32276 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [d548776e-0c72-4a2a-bb65-729137fcbfc7] Ack server push request, request = NotifySubscriberRequest, requestId = 11
+15:14:35:836  INFO 32276 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:14:35:837  INFO 32276 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+15:14:35:840  INFO 32276 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+15:14:35:861  INFO 32276 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+15:14:35:979  INFO 32276 --- [main] com.dyh.trade.TradeApplication           : Started TradeApplication in 17.281 seconds (JVM running for 19.004)

@@ -1,0 +1,9 @@
+# 项目排除路径
+/cart-service/target/
+/dyh-api/target/
+/dyh-gateway/target/
+/hm-common/target/
+/item-service/target/
+/pay-service/target/
+/trade-service/target/
+/user-service/target/
